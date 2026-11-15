@@ -126,7 +126,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="plugin.video.streaming.archiv" name="Streaming Archiv" version="1.0.0" provider-name="Streaming Archiv-Team">
+<addon id="plugin.video.streaming.archiv" name="Streaming Archiv" version="1.0.1" provider-name="Streaming Archiv-Team">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" />
@@ -164,7 +164,7 @@
       <screenshot>resources/screenshot-04.jpg</screenshot>
     </assets>
   </extension>
-</addon><addon id="plugin.video.archiv.navigator" version="2026.09.23" name="Archiv Navigator" provider-name="Archiv Navigator-Team,mr-evil1">
+</addon><addon id="plugin.video.archiv.navigator" version="2026.09.24" name="Archiv Navigator" provider-name="Archiv Navigator-Team,mr-evil1">
     <requires>
 		<import addon="xbmc.python" version="3.0.0" />
 		<import addon="script.module.requests" />
@@ -654,7 +654,7 @@ Es handelt sich lediglich um eine Drittanbieter-Erweiterung, die dem System hinz
     </assets>
   </extension>
 
-</addon><addon id="plugin.video.vodkool" name="KOOL.TO (Ultimate)" version="2.0.9" provider-name="Kato14,mr-evil1">
+</addon><addon id="plugin.video.vodkool" name="KOOL.TO (Ultimate)" version="2.0.10" provider-name="Kato14,mr-evil1">
   <requires>
     <import addon="script.module.requests" />
     <import addon="inputstream.ffmpegdirect" />
@@ -699,7 +699,7 @@ Es handelt sich lediglich um eine Drittanbieter-Erweiterung, die dem System hinz
         <icon>icon.png</icon>
     </assets>
   </extension>
-</addon><addon id="script.codex.livetv.handshake" name="Live TV Handshake" version="1.0.0" provider-name="Codex">
+</addon><addon id="script.codex.livetv.handshake" name="Live TV Handshake" version="1.0.1" provider-name="Codex">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
     <import addon="service.stube.livetv.data" version="0.0.0" /></requires>
@@ -732,7 +732,7 @@ Es handelt sich lediglich um eine Drittanbieter-Erweiterung, die dem System hinz
     <description lang="de_DE">Beendet Kodi, wenn das Build nicht in der richtigen APK läuft.</description>
     <platform>android</platform>
   </extension>
-</addon><addon id="service.firex.updater" name="Fire X Updatepruefung" version="1.1.7" provider-name="Codex">
+</addon><addon id="service.firex.updater" name="Fire X Updatepruefung" version="1.1.8" provider-name="Codex">
   <requires>
     <import addon="xbmc.python" version="3.0.1" />
   </requires>
@@ -1109,7 +1109,7 @@ v1.0.1 (2019-08-06)
       <icon>icon.png</icon>
     </assets>
   </extension>
-</addon><addon id="plugin.video.kodiboxtv" name="Kodibox TV" version="2028.08.29.6" provider-name="Fire X">
+</addon><addon id="plugin.video.kodiboxtv" name="Kodibox TV" version="2028.08.29.7" provider-name="Fire X">
 	<requires>
 		<import addon="xbmc.python" version="3.0.1" />
 		<import addon="script.module.requests" />
@@ -1144,4 +1144,20 @@ v1.0.1 (2019-08-06)
     <news>1.1.2: Nahtloser Ladebalken beim Skin-Wechsel ohne Schwarzbild.</news>
     <assets><icon>icon.png</icon><fanart>fanart.png</fanart></assets>
   </extension>
+</addon><addon id="script.nova.server.status" name="Live TV Server Test" version="1.0.1" provider-name="NOVA">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0" />
+        <import addon="script.module.requests" />
+    </requires>
+    <extension point="xbmc.python.script" library="default.py">
+        <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="de_DE">Prüft ob Live TV 1, Live TV 2 und Live TV 3 online sind</summary>
+        <description lang="de_DE">Zeigt auf einen Blick den aktuellen Online-/Offline-Status der Server von Live TV 1, Live TV 2 und Live TV 3.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
 </addon></addons>
