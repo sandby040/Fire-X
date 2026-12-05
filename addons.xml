@@ -126,7 +126,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="plugin.video.streaming.archiv" name="Streaming Archiv" version="1.0.1" provider-name="Streaming Archiv-Team">
+<addon id="plugin.video.streaming.archiv" name="Streaming Archiv" version="1.0.2" provider-name="Streaming Archiv-Team">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" />
@@ -164,7 +164,7 @@
       <screenshot>resources/screenshot-04.jpg</screenshot>
     </assets>
   </extension>
-</addon><addon id="plugin.video.archiv.navigator" version="2026.09.24" name="Archiv Navigator" provider-name="Archiv Navigator-Team,mr-evil1">
+</addon><addon id="plugin.video.archiv.navigator" version="2026.09.25" name="Archiv Navigator" provider-name="Archiv Navigator-Team,mr-evil1">
     <requires>
 		<import addon="xbmc.python" version="3.0.0" />
 		<import addon="script.module.requests" />
