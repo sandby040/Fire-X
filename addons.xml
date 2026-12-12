@@ -1096,7 +1096,7 @@ v1.0.1 (2019-08-06)
 		</assets>
 	</extension>
 </addon>
-<addon id="service.stube.livetv.data" name="Stube Live TV Datenpaket" version="2026.10.04.3" provider-name="box3">
+<addon id="service.stube.livetv.data" name="Stube Live TV Datenpaket" version="2026.10.04.4" provider-name="box3">
   <requires>
     <import addon="xbmc.python" version="3.0.1" />
   </requires>
