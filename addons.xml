@@ -726,7 +726,7 @@ Es handelt sich lediglich um eine Drittanbieter-Erweiterung, die dem System hinz
       <platform>android</platform>
     </extension>
   </addon>
-  <addon id="service.firex.updater" name="Fire X Updatepruefung" version="1.2.0" provider-name="Codex">
+  <addon id="service.firex.updater" name="Fire X Updatepruefung" version="1.2.1" provider-name="Codex">
     <requires>
       <import addon="xbmc.python" version="3.0.1" />
     </requires>
@@ -1131,7 +1131,7 @@ v1.0.1 (2019-08-06)
       </assets>
     </extension>
   </addon>
-  <addon id="plugin.program.nova.installer" name="N3 – Nova Updater" version="1.1.3" provider-name="Nova, OpenWizard contributors">
+  <addon id="plugin.program.nova.installer" name="N3 – Nova Updater" version="1.1.4" provider-name="Nova, OpenWizard contributors">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
