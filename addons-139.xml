@@ -151,7 +151,7 @@
       <screenshot>resources/screenshot-04.jpg</screenshot>
     </assets>
   </extension>
-</addon><addon id="plugin.video.archiv.navigator" version="2026.09.28" name="Archiv Navigator" provider-name="Archiv Navigator-Team,mr-evil1">
+</addon><addon id="plugin.video.archiv.navigator" version="2026.09.29" name="Archiv Navigator" provider-name="Archiv Navigator-Team,mr-evil1">
     <requires>
 		<import addon="xbmc.python" version="3.0.0" />
 		<import addon="script.module.requests" />
@@ -1835,7 +1835,7 @@ v1.0.1 (2019-08-06)
       <icon>icon.png</icon>
     </assets>
   </extension>
-</addon><addon id="script.nova.patchnotes" name="NOVA Patch Notes" version="1.0.0" provider-name="NOVA">
+</addon><addon id="script.nova.patchnotes" name="NOVA Patch Notes" version="1.0.1" provider-name="NOVA">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
   </requires>
