@@ -1186,7 +1186,7 @@ v1.0.1 (2019-08-06)
       <fanart>fanart.jpg</fanart>
     </assets> 
   </extension>
-</addon><addon id="plugin.video.stalker.macsimum" name="[COLORred]Stalker[/COLOR][COLORgrey]Mac[/COLOR]:simum" version="21.5.12" provider-name="[COLOR orange]mod_by_Adrian[/COLOR]">
+</addon><addon id="plugin.video.stalker.macsimum" name="[COLORred]Stalker[/COLOR][COLORgrey]Mac[/COLOR]:simum" version="21.5.13" provider-name="[COLOR orange]mod_by_Adrian[/COLOR]">
   <requires>
     <import addon="xbmc.python" version="3.0.1" />
     <import addon="script.module.requests" />
