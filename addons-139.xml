@@ -1832,7 +1832,7 @@ v1.0.1 (2019-08-06)
       <icon>icon.png</icon>
     </assets>
   </extension>
-</addon><addon id="script.nova.patchnotes" name="NOVA Patch Notes" version="1.0.2" provider-name="NOVA">
+</addon><addon id="script.nova.patchnotes" name="NOVA Patch Notes" version="1.0.3" provider-name="NOVA">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
   </requires>
