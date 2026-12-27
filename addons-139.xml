@@ -846,7 +846,7 @@ v1.0.1 (2019-08-06)
       </assets>
     </extension>
   </addon>
-  <addon id="plugin.video.xxx" name="Porno Stube" version="1.0.1" provider-name="XXX">
+  <addon id="plugin.video.xxx" name="Porno Stube" version="1.0.2" provider-name="XXX">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" />
